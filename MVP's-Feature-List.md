@@ -1,9 +1,5 @@
 Welcome to the BalancedWorkspace wiki!
 
-MVP's Feature List
-
-Balanced Workspace
-
 1. Ticket
 
 CREATE: Logged-in user can create an outgoing ticket. 
