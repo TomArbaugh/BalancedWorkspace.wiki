@@ -36,4 +36,3 @@ DELETE: Logged-in user can delete their message triggers.
 
 
 
-![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/CapStone/docs/47C49F39-C211-4D14-BA15-714FF9E865E3_4_5005_c.jpeg)
