@@ -173,4 +173,4 @@ When I'm on the /customer/:id, or /users/:id/customers pages:
 I can click "Delete" to permanently delete a customer.
 So that I can remove no longer existing customers.
 
-![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/CapStone/docs/125ABE61-65CD-4789-9824-5414B9AADAFF.jpeg)
+![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/CapStone/docs/47C49F39-C211-4D14-BA15-714FF9E865E3_4_5005_c.jpeg)
