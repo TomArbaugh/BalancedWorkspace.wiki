@@ -32,7 +32,7 @@ READ: Logged-in user can view their existing message triggers, and messages that
 UPDATE: Logged-in user can update their message triggers.  
 DELETE: Logged-in user can delete their message triggers.
 
-![alt text](image.png)
+![image]https://github.com/TomArbaugh/BalancedWorkspace/blob/main/CapStone/docs/image.png
 Backend Routes
 Table users { //employee
   id integer [primary key]
