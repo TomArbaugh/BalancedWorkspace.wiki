@@ -1,4 +1,4 @@
-![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/CapStone/docs/image.png)
+![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/docs/images/image.png)
 Backend Routes
 Table users { //employee
   id integer [primary key]
