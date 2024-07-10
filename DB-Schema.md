@@ -1,5 +1,5 @@
-![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/docs/images/image.png)
-Backend Routes
+![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/docs/images/schema.jpeg)
+
 Table users { //employee
   id integer [primary key]
   username varchar [not null, unique]
@@ -8,7 +8,7 @@ Table users { //employee
 }
 
 Table customers {
-  id integer [primary key, not null, ref: < tickets.id]
+  id integer [primary key, not null]
   user_id integer [not null, ref: > users.id]
   name varchar [not null]
   email varchar [not null]
@@ -17,17 +17,19 @@ Table customers {
 Table tickets {
   id integer [primary key]
   user_id integer [not null, ref: > users.id]
+  customer_id integer [not null, ref: > customers.id]
   title varchar [not null]
   requester varchar [not null]
   Assignee varchar [not null]
   type select [not null]
   priority select [not null]
-  type select [not null]
-  apply_macro select [not null, ref: < macros.id] 
+  topic select [not null]
+  apply_macro select [not null, ref: > macros.id] 
 }
 
 Table macros {
-   id integer [primary key, ref: > users.id]
+   id integer [primary key]
+   use_id integer [ref: > users.id]
    name varchar [not null]
    description varchar [not null]
    available_for select [not null]
@@ -35,7 +37,8 @@ Table macros {
 }
 
 Table message_triggers { //shown in sent-box when ticket closed or customer deleted
-  id integer [primary key, ref: > users.id]
+  id integer [primary key]
+  use_id integer [ref: > users.id]
   title varchar [not null]
   description varchar [not null]
   active select [not null]
