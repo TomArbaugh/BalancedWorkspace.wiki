@@ -24,6 +24,7 @@ Table tickets {
   type select [not null]
   priority select [not null]
   topic select [not null]
+  photo_url varchar
   apply_macro select [not null, ref: > macros.id] 
 }
 
