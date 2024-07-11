@@ -1,4 +1,4 @@
-![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/docs/images/updated_schema.jpeg)
+![image](https://github.com/TomArbaugh/BalancedWorkspace/blob/main/docs/images/Most_UP_TO_DATE_schema.jpeg)
 
 Table users { //employee
   id integer [primary key]
