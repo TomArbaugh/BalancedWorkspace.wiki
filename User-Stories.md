@@ -34,7 +34,7 @@ I can log out of my account and be redirected to the landing page.
 So that I can easily log out to keep my information secure.
 1. Tickets
 
-Create Tickets
+Tickets
 
 As a logged in user, I want to be able to create new tickets.
 When I'm on the /new-ticket page:
@@ -66,7 +66,7 @@ I can click "Delete" to permanently delete a ticket I have posted.
 So that when I realize I shouldn't have publicly said something, I can easily remove it.
 2. Comments
 
-Create Customers
+Customers
 
 As a logged in user, I want to be able to create customers.
 When I'm on the /customers page:
